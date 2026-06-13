@@ -1,0 +1,33 @@
+{
+  "name": "manik-portfolio",
+  "version": "1.0.0",
+  "description": "Professional Portfolio Website for Manik B - Software Engineer",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite",
+    "preview": "vite preview",
+    "build": "vite build",
+    "deploy": "netlify deploy --prod"
+  },
+  "devDependencies": {
+    "dotenv": "^16.3.1",
+    "terser": "^5.48.0",
+    "vite": "^5.0.0"
+  },
+  "keywords": [
+    "portfolio",
+    "software-engineer",
+    "java",
+    "react",
+    "spring-boot"
+  ],
+  "author": "Manik B",
+  "email": "manikvbelure@gmail.com",
+  "website": "https://manikb.netlify.app",
+  "social": {
+    "linkedin": "https://linkedin.com/in/manik-b-7471583b8",
+    "github": "https://github.com/ManikBelure",
+    "email": "manikvbelure@gmail.com"
+  },
+  "license": "MIT"
+}
