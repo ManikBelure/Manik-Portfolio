@@ -64,8 +64,10 @@
   box-shadow: 0 1px 0 rgba(17, 17, 40, 0.04);
 }
 
-:root[data-theme="light"] .hero-image {
-  box-shadow: 0 10px 30px rgba(17, 17, 40, 0.12);
+:root[data-theme="light"] .hero-avatar-frame {
+  box-shadow:
+    inset 0 0 0 1px rgba(17, 17, 40, 0.08),
+    0 12px 30px rgba(17, 17, 40, 0.18);
 }
 
 :root[data-theme="light"] .skill-category,
@@ -463,6 +465,8 @@ h4 {
 .hero-avatar-wrap {
   position: relative;
   margin-bottom: 1.5rem;
+  width: 168px;
+  height: 168px;
 }
 
 .hero-avatar-wrap::before {
@@ -487,14 +491,41 @@ h4 {
   }
 }
 
-.hero-image {
-  width: 160px;
-  height: 160px;
+.hero-avatar-frame {
+  width: 168px;
+  height: 168px;
   border-radius: 50%;
-  object-fit: cover;
+  overflow: hidden;
   border: 4px solid var(--bg);
+  background: radial-gradient(circle at 50% 30%, #4b4f63, #23242f 75%);
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 255, 255, 0.08),
+    0 12px 30px rgba(0, 0, 0, 0.35);
+  position: relative;
+}
+
+.hero-avatar-frame::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle at 50% 110%,
+    rgba(167, 139, 250, 0.35),
+    transparent 60%
+  );
+  mix-blend-mode: soft-light;
+  pointer-events: none;
+}
+
+.hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 4%;
   display: block;
-  background: var(--bg);
+  transform: scale(1.12);
+  filter: saturate(1.1) contrast(1.08) brightness(1.04) grayscale(0.08);
 }
 
 .hero-title {

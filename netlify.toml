@@ -1,6 +1,11 @@
 [build]
-  publish = "."
-  command = "echo 'No build required'"
+  publish = "dist"
+  command = "npm run build"
 
 [context.production]
-  command = "echo 'No build required'"
+  command = "npm run build"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
