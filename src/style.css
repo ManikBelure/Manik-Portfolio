@@ -973,8 +973,16 @@ section {
 .project-header h3 {
   font-size: 1.2rem;
   color: var(--text-color);
-  margin-bottom: 0.9rem;
+  margin-bottom: 0.3rem;
   line-height: 1.35;
+}
+
+.project-date {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-bottom: 0.9rem;
 }
 
 .project-tags {
